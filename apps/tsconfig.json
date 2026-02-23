@@ -1,0 +1,4 @@
+{
+  "include": ["**/*.ts", "**/*.tsx", "App.jsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
